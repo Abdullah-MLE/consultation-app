@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  consultation-app:
+    build: .
+    container_name: consultation-app
+    restart: always
+    ports:
+      - "3000:8000"  # هنا بنربط بورت 3000 خارجي ببورت 8000 الداخلي
+    env_file:
+      - .env
